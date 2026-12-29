@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Attendance &amp; Bunk Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <h1>Attendance Calculator</h1>
+    <p class="intro">Check your attendance and plan your next class.</p>
+
+    <form id="attendance-form" novalidate>
+      <label for="total">Total classes held</label>
+      <input id="total" type="number" min="0" step="1" placeholder="e.g. 40" required>
+
+      <label for="attended">Total classes attended</label>
+      <input id="attended" type="number" min="0" step="1" placeholder="e.g. 32" required>
+
+      <label for="target">Required percentage</label>
+      <div class="percentage-input">
+        <input id="target" type="number" min="0" max="100" step="any" value="75" required>
+        <span>%</span>
+      </div>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <p id="current-percentage" class="current-percentage"></p>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+</body>
+</html>
